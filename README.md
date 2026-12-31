@@ -16,6 +16,7 @@ step matters, and how to verify you actually got it.
 | Vite | CVE-2026-39363 — HMR WebSocket `fetchModule` arbitrary file read | [vite/CVE-2026-39363.md](vite/CVE-2026-39363.md) |
 | Apache Tomcat | CVE-2026-34486 — Tribes EncryptInterceptor bypass → Java deserialization RCE | [tomcat/CVE-2026-34486.md](tomcat/CVE-2026-34486.md) |
 | Apache ActiveMQ | CVE-2026-34197 — Jolokia `addNetworkConnector` → XBean Spring XML RCE | [activemq/CVE-2026-34197.md](activemq/CVE-2026-34197.md) |
+| Nginx UI | CVE-2026-27944 — unauthenticated backup download + key leak → admin takeover | [nginx-ui/CVE-2026-27944.md](nginx-ui/CVE-2026-27944.md) |
 
 ## How to read a walkthrough
 
