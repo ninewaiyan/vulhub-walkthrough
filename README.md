@@ -14,6 +14,7 @@ step matters, and how to verify you actually got it.
 | Apache ActiveMQ | CVE-2026-149118 — WebSocket subprotocol → XBean RCE (unauth, root) | [activemq/CVE-2026-149118.md](activemq/CVE-2026-149118.md) |
 | Gotenberg | CVE-2026-40281 — ExifTool argument injection → unauthenticated RCE | [gotenberg/CVE-2026-40281.md](gotenberg/CVE-2026-40281.md) |
 | Vite | CVE-2026-39363 — HMR WebSocket `fetchModule` arbitrary file read | [vite/CVE-2026-39363.md](vite/CVE-2026-39363.md) |
+| Apache Tomcat | CVE-2026-34486 — Tribes EncryptInterceptor bypass → Java deserialization RCE | [tomcat/CVE-2026-34486.md](tomcat/CVE-2026-34486.md) |
 
 ## How to read a walkthrough
 
