@@ -11,6 +11,7 @@ step matters, and how to verify you actually got it.
 | App | Vulnerability | Walkthrough |
 |---|---|---|
 | 1Panel | CVE-2024-39907 — authenticated SQL injection → arbitrary file write (root) | [1panel/CVE-2024-39907.md](1panel/CVE-2024-39907.md) |
+| Apache ActiveMQ | CVE-2026-149118 — WebSocket subprotocol → XBean RCE (unauth, root) | [activemq/CVE-2026-149118.md](activemq/CVE-2026-149118.md) |
 
 ## How to read a walkthrough
 
