@@ -1,0 +1,28 @@
+# Vulhub Walkthroughs
+
+Step-by-step learning walkthroughs for Vulhub labs — *what* to do, *why* each
+step matters, and how to verify you actually got it.
+
+> For authorized local lab use only. Every walkthrough documents scope first
+> and targets a disposable Vulhub container.
+
+## Index
+
+| App | Vulnerability | Walkthrough |
+|---|---|---|
+| 1Panel | CVE-2024-39907 — authenticated SQL injection → arbitrary file write (root) | [1panel/CVE-2024-39907.md](1panel/CVE-2024-39907.md) |
+
+## How to read a walkthrough
+
+1. Read the **Why** note under each step before running the command.
+2. Run the commands against your own Vulhub lab instance.
+3. Confirm the **verification** step yourself (never trust a 200/500 alone).
+4. Try the challenge again from a clean container without looking.
+
+## Lab setup example (1Panel)
+
+```bash
+cd vulhub/1panel/CVE-2024-39907
+docker compose up -d
+# target: http://<host>:10086
+```
