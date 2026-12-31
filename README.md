@@ -19,6 +19,7 @@ step matters, and how to verify you actually got it.
 | Nginx UI | CVE-2026-27944 — unauthenticated backup download + key leak → admin takeover | [nginx-ui/CVE-2026-27944.md](nginx-ui/CVE-2026-27944.md) |
 | OpenClaw | CVE-2026-25253 — CSWSH token leak → config.patch CLI backend → RCE | [openclaw/CVE-2026-25253.md](openclaw/CVE-2026-25253.md) |
 | GNU InetUtils | CVE-2026-24061 — telnetd `USER` argument injection → root auth bypass | [inetutils/CVE-2026-24061.md](inetutils/CVE-2026-24061.md) |
+| n8n | CVE-2026-21858 + CVE-2025-68613 — unauth file read → forged admin JWT → expression RCE | [n8n/CVE-2026-21858.md](n8n/CVE-2026-21858.md) |
 
 ## How to read a walkthrough
 
