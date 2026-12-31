@@ -17,6 +17,7 @@ step matters, and how to verify you actually got it.
 | Apache Tomcat | CVE-2026-34486 — Tribes EncryptInterceptor bypass → Java deserialization RCE | [tomcat/CVE-2026-34486.md](tomcat/CVE-2026-34486.md) |
 | Apache ActiveMQ | CVE-2026-34197 — Jolokia `addNetworkConnector` → XBean Spring XML RCE | [activemq/CVE-2026-34197.md](activemq/CVE-2026-34197.md) |
 | Nginx UI | CVE-2026-27944 — unauthenticated backup download + key leak → admin takeover | [nginx-ui/CVE-2026-27944.md](nginx-ui/CVE-2026-27944.md) |
+| OpenClaw | CVE-2026-25253 — CSWSH token leak → config.patch CLI backend → RCE | [openclaw/CVE-2026-25253.md](openclaw/CVE-2026-25253.md) |
 
 ## How to read a walkthrough
 
